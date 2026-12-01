@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appointment Setter (Remote) | Now Hiring</title>
+<meta name="description" content="Remote appointment setter seat. Warm inbound leads, commission on every sign-up and every high-ticket deal you set.">
+<meta property="og:title" content="Appointment Setter (Remote) | Now Hiring">
+<meta property="og:description" content="Warm inbound leads. No cold calling. Commission on every sign-up and every high-ticket deal you set.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f1110; --ink-2:#3a3f3c; --ink-3:#6b716d; --line:#e4e6e3; --bg:#f6f6f3; --card:#fff;
+    --accent:#1f7a4d; --accent-ink:#0f4a2d; --accent-soft:#e6f2ea; --warn:#b4442a;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif}
+  h1,h2,h3,.display{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em;margin:0}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+  .brand{font-family:"Inter Tight";font-weight:800;font-size:17px;letter-spacing:-.01em}
+  .brand span{color:var(--accent)}
+  .pill{font-size:13px;font-weight:600;color:var(--accent-ink);background:var(--accent-soft);padding:6px 12px;border-radius:999px}
+
+  .hero{padding:48px 0 40px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.02;font-weight:800;margin:14px 0 18px;max-width:14ch}
+  .hero p.lede{font-size:19px;color:var(--ink-2);max-width:56ch;margin:0 0 28px}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;
+       padding:15px 22px;border-radius:12px;border:0;font-size:16px;cursor:pointer;transition:transform .12s ease,background .2s}
+  .btn:hover{background:#000}
+  .btn:active{transform:scale(.98)}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:40px}
+  .facts div{background:var(--card);padding:16px 18px}
+  .facts dt{font-size:12px;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+  .facts dd{margin:4px 0 0;font-weight:600}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:56px 0}
+  section h2{font-size:26px;font-weight:700;margin-bottom:14px}
+  section p{color:var(--ink-2);margin:0 0 14px}
+  ul.list{list-style:none;padding:0;margin:0}
+  ul.list li{padding:12px 0 12px 30px;border-top:1px solid var(--line);position:relative;color:var(--ink-2)}
+  ul.list li:last-child{border-bottom:1px solid var(--line)}
+  ul.list li::before{content:"";position:absolute;left:4px;top:21px;width:10px;height:10px;border-radius:3px;background:var(--accent)}
+  ul.list.no li::before{background:var(--warn);border-radius:50%}
+  ul.list b{color:var(--ink)}
+
+  .pay{background:var(--ink);color:#fff;border-radius:20px;padding:40px;margin:0 0 56px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+  .pay h2{color:#fff;font-size:30px}
+  .pay p{color:#c9cdca}
+  .pay table{width:100%;border-collapse:collapse;font-size:15px}
+  .pay td{padding:11px 0;border-bottom:1px solid #2a2e2c}
+  .pay td:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+  .pay .note{font-size:13px;color:#8d938f;margin-top:12px}
+
+  /* form */
+  #apply{padding:0 0 80px}
+  .formcard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:40px;max-width:760px;margin:0 auto}
+  .formcard h2{font-size:32px;margin-bottom:6px}
+  .formcard .sub{color:var(--ink-3);margin:0 0 28px}
+  fieldset{border:0;padding:0;margin:0 0 30px}
+  legend{font-family:"Inter Tight";font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:14px}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .f{margin-bottom:16px}
+  label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+  .hint{display:block;font-weight:400;color:var(--ink-3);font-size:13.5px;margin:-2px 0 8px}
+  input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fbfbf9;border:1px solid #d6d9d5;border-radius:10px;padding:12px 14px;transition:border-color .15s,box-shadow .15s}
+  textarea{min-height:110px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);background:#fff}
+  .bad{border-color:var(--warn)!important}
+  .err{color:var(--warn);font-size:13.5px;margin-top:6px;display:none}
+  .bad + .err,.show{display:block}
+  .loombox{background:var(--accent-soft);border-radius:14px;padding:18px 18px 4px}
+  .loombox strong{color:var(--accent-ink)}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .submit{width:100%;justify-content:center;padding:17px;font-size:17px}
+  .submit[disabled]{opacity:.6;cursor:wait}
+  .fine{text-align:center;color:var(--ink-3);font-size:13.5px;margin-top:12px}
+  .done{text-align:center;padding:30px 10px}
+  .done h2{font-size:34px;margin-bottom:10px}
+  .done p{color:var(--ink-2);max-width:48ch;margin:0 auto}
+  footer{border-top:1px solid var(--line);padding:24px 0;color:var(--ink-3);font-size:13.5px}
+
+  @media (max-width:820px){
+    .grid,.pay{grid-template-columns:1fr;gap:36px}
+    .facts{grid-template-columns:1fr 1fr}
+    .row{grid-template-columns:1fr}
+    .formcard,.pay{padding:26px 20px}
+    .hero{padding-top:24px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">Setter <span>Application</span></div>
+    <div class="pill">Hiring now</div>
+  </header>
+
+  <div class="hero">
+    <div class="eyebrow">Sales · Remote · Appointment Setter</div>
+    <h1>Set calls for leads who already raised their hand.</h1>
+    <p class="lede">Every lead you call opted in for a free ecom course from a creator they already watch in the last few minutes. No cold calling, no buying lists. You call fast, get them started on the software, and book the ones who want more with our closer.</p>
+    <a class="btn" href="#apply">Apply in 3 minutes →</a>
+    <dl class="facts">
+      <div><dt>Location</dt><dd>Remote</dd></div>
+      <div><dt>Hours</dt><dd id="f-hours"></dd></div>
+      <div><dt>Leads</dt><dd>Warm inbound</dd></div>
+      <div><dt>Pay</dt><dd>Commission</dd></div>
+    </dl>
+  </div>
+
+  <div class="grid">
+    <section>
+      <h2>The seat</h2>
+      <p>Our creator's YouTube and Instagram send people to a free branded-dropshipping course. When someone opts in, they land in your queue. You're the first voice they hear.</p>
+      <ul class="list">
+        <li><b>Speed to lead.</b> New opt-ins get a text and a call within 5 minutes. Replies get a call within 10.</li>
+        <li><b>Get them started.</b> Walk them through signing up for the software the course runs on.</li>
+        <li><b>Book the high ticket.</b> The ones who want hands-on help go on a call with our closer.</li>
+        <li><b>Own your numbers.</b> Every call recorded, EOD by midnight ET, and your EOD matches the CRM.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Who this is for</h2>
+      <ul class="list">
+        <li><b>Strong on the phone.</b> It's the whole job.</li>
+        <li><b>Fluent English.</b> Our leads are mostly in the US and Canada.</li>
+        <li><b>Coachable.</b> You take direct feedback and use it the same day.</li>
+        <li><b>Reliable.</b> You tell us before the shift, not after.</li>
+        <li><b>Setting or SDR experience helps.</b> Hungry and sharp beats a long CV.</li>
+      </ul>
+      <h2 style="margin-top:34px">Not for you if</h2>
+      <ul class="list no">
+        <li>You want a salary to show up.</li>
+        <li>You'd pad your numbers instead of saying "I'm behind".</li>
+        <li>You're stacking three offers at once.</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="pay">
+    <div>
+      <h2>How you get paid</h2>
+      <p>Commission on two things: every software sign-up you get, and every high-ticket deal you set that closes. Paid on the team's pay periods.</p>
+      <p>Programs our closer sells run $2,500 to $7,000.</p>
+    </div>
+    <div>
+      <table>
+        <tr><td>Software sign-up, weekdays</td><td>10% of the payout</td></tr>
+        <tr><td>Software sign-up, Sat–Sun</td><td>12% of the payout</td></tr>
+        <tr><td>High-ticket deal you set</td><td id="f-ht"></td></tr>
+      </table>
+      <div class="note">No base salary. You're paid on results.</div>
+    </div>
+  </div>
+
+  <div id="apply">
+    <div class="formcard" id="formcard">
+      <h2>Apply</h2>
+      <p class="sub">We read every application. If you make the first cut, you get a live call where you run a role play.</p>
+
+      <form id="form" novalidate>
+        <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <fieldset>
+          <legend>You</legend>
+          <div class="f"><label for="name">Full name</label><input id="name" name="name" required autocomplete="name"><div class="err">Your full name.</div></div>
+          <div class="row">
+            <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"><div class="err">A valid email.</div></div>
+            <div class="f"><label for="phone">Phone (with country code)</label><input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="+1 555 000 0000"><div class="err">Your phone number.</div></div>
+          </div>
+          <div class="row">
+            <div class="f"><label for="country">Country you're based in</label><input id="country" name="country" required autocomplete="country-name"><div class="err">Your country.</div></div>
+            <div class="f"><label for="city">City / state</label><input id="city" name="city" autocomplete="address-level2" placeholder="e.g. Miami, FL"></div>
+          </div>
+          <div class="f"><label for="social">Link to your social media</label><span class="hint">Instagram, LinkedIn or X.</span><input id="social" name="social" placeholder="https://"></div>
+          <div class="f"><label for="source">How did you hear about this?</label><input id="source" name="source"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Experience</legend>
+          <div class="f"><label for="experience">Setting / SDR experience</label><span class="hint">Offers, niches, how long on each, your numbers (dials, sets, show rate, cash). Be specific. None? Say so and tell us what you've sold.</span><textarea id="experience" name="experience" required></textarea><div class="err">Tell us your experience, even if it's none.</div></div>
+          <div class="f"><label for="training">Sales training you've invested in</label><span class="hint">Programs, mentors, what you took from each.</span><textarea id="training" name="training"></textarea></div>
+          <div class="f"><label for="situation">Current situation</label><span class="hint">On another offer? Working a 9–5? Between jobs?</span><input id="situation" name="situation" required><div class="err">Your current situation.</div></div>
+          <div class="f"><label for="english">English</label>
+            <select id="english" name="english" required><option value="">Select</option><option>Native</option><option>Fluent</option><option>Good, with an accent</option><option>Still learning</option></select><div class="err">Pick one.</div></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Commitment</legend>
+          <div class="f"><label for="hours" id="hours-label"></label>
+            <select id="hours" name="hours" required><option value="">Select</option><option>Yes, fully</option><option>Yes, with some limits (I'll explain)</option><option>No</option></select><div class="err">Pick one.</div></div>
+          <div class="f"><label for="commission">This seat is commission only. Are you good with that?</label>
+            <select id="commission" name="commission" required><option value="">Select</option><option>Yes</option><option>I'd need to talk about it</option><option>No</option></select><div class="err">Pick one.</div></div>
+          <div class="row">
+            <div class="f"><label for="start">If you got the offer today, when could you start?</label><input id="start" name="start" required placeholder="Tomorrow, next week…"><div class="err">When you could start.</div></div>
+            <div class="f"><label for="setup">Laptop + reliable internet?</label>
+              <select id="setup" name="setup" required><option value="">Select</option><option>Yes, both</option><option>Laptop only</option><option>Working on it</option></select><div class="err">Pick one.</div></div>
+          </div>
+          <div class="f"><label for="why">Why this seat?</label><span class="hint">Be honest. Why this team and not any sales job?</span><textarea id="why" name="why" required></textarea><div class="err">Tell us why.</div></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Loom · required</legend>
+          <div class="loombox">
+            <div class="f"><label for="loom">Loom link</label>
+              <span class="hint">Record 60–90 seconds: who you are, your reps, why you'd crush this seat. <strong id="loom-word"></strong> No Loom, no review.</span>
+              <input id="loom" name="loom" type="url" required placeholder="https://www.loom.com/share/..."><div class="err">A Loom link (loom.com/share/…).</div></div>
+          </div>
+        </fieldset>
+
+        <button class="btn submit" type="submit" id="submit">Submit application</button>
+        <div class="err" id="send-err" style="text-align:center">Couldn't send. Check your connection and try again.</div>
+        <p class="fine">Takes about 3 minutes. We read every one.</p>
+      </form>
+    </div>
+  </div>
+
+  <footer>Remote sales team · Ecom education</footer>
+</div>
+
+<script>
+// ===== Settings Zouil can change =====
+const CONFIG = {
+  endpoint: "https://script.google.com/macros/s/AKfycbzfaj2Wzo3omvSBGv5oaTSBMAO_zew0HSfLxgFd29Y075JdgOoY3jyjGXVvy2pM0BCJag/exec",                       // Apps Script web app URL (…/exec). Empty = test mode, nothing is sent.
+  hours: "9am–9pm ET, Mon–Sat",          // the facts strip
+  hoursQuestion: "The schedule is 9am–9pm ET, Monday to Saturday. Are you good with that?",
+  highTicket: "Commission on every close",
+  loomWord: "Start the video by saying \"Setter\" out loud.",
+};
+// =====================================
+
+document.getElementById('f-hours').textContent = CONFIG.hours;
+document.getElementById('hours-label').textContent = CONFIG.hoursQuestion;
+document.getElementById('f-ht').textContent = CONFIG.highTicket;
+document.getElementById('loom-word').textContent = CONFIG.loomWord;
+
+const form = document.getElementById('form');
+const btn = document.getElementById('submit');
+
+function valid(el){
+  const v = el.value.trim();
+  if (!el.required) return true;
+  if (!v) return false;
+  if (el.type === 'email') return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  if (el.name === 'loom') return /^https?:\/\/(www\.)?loom\.com\/(share|embed)\/\S+/i.test(v);
+  if (el.type === 'tel') return v.replace(/\D/g,'').length >= 7;
+  return true;
+}
+form.addEventListener('input', e => { if (e.target.classList.contains('bad') && valid(e.target)) e.target.classList.remove('bad'); });
+form.addEventListener('change', e => { if (e.target.classList.contains('bad') && valid(e.target)) e.target.classList.remove('bad'); });
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  document.getElementById('send-err').classList.remove('show');
+  let first = null;
+  form.querySelectorAll('input,select,textarea').forEach(el => {
+    if (el.name === 'website') return;
+    const ok = valid(el);
+    el.classList.toggle('bad', !ok);
+    if (!ok && !first) first = el;
+  });
+  if (first){ first.scrollIntoView({behavior:'smooth', block:'center'}); first.focus({preventScroll:true}); return; }
+
+  btn.disabled = true; btn.textContent = 'Sending…';
+  const data = new URLSearchParams(new FormData(form));
+  try {
+    if (CONFIG.endpoint) {
+      await fetch(CONFIG.endpoint, { method:'POST', mode:'no-cors', body:data });
+    } else {
+      console.log('TEST MODE, not sent:', Object.fromEntries(data));
+      await new Promise(r => setTimeout(r, 400));
+    }
+    document.getElementById('formcard').innerHTML =
+      '<div class="done"><h2>Got it. 🔥</h2><p>We read every application. If you make the first cut, we\'ll reach out by text or email to book your role-play call. Keep your phone close.</p></div>';
+    document.getElementById('formcard').scrollIntoView({behavior:'smooth', block:'start'});
+  } catch (err) {
+    btn.disabled = false; btn.textContent = 'Submit application';
+    document.getElementById('send-err').classList.add('show');
+  }
+});
+</script>
+</body>
+</html>
